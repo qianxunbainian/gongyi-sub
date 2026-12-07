@@ -5,13 +5,6 @@ log-level: info
 ipv6: false
 proxies:
 - type: trojan
-  server: 167.88.61.175
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: blog.browseseniorrolesandenhanceyourcareertoday.com
-  name: 公益·瑞典+V2CROSS.COM
-- type: trojan
   server: 66.163.112.142
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
@@ -32,137 +25,26 @@ proxies:
   udp: true
   sni: resources.unlockyourfuturefindyourperfectcareer.com
   name: 公益·EPODONIOS-3
-- type: vless
-  server: 172.66.44.124
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  udp: true
-  network: ws
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮
-- type: vless
-  server: kclx.eu.org
-  port: 443
-  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
-  udp: true
-  network: ws
-  tls: true
-  servername: kclx.eu.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /154.16.10.34-8080
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮
-- type: vless
-  server: 104.21.77.142
-  port: 2096
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  udp: true
-  network: ws
-  tls: true
-  servername: courses.mftplus.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: courses.mftplus.qzz.io
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮-2
-- type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  udp: true
-  network: ws
-  tls: true
-  servername: web-tomcat.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-  name: 公益·🇨🇦 Canada, Toronto
-- type: vless
-  server: nuclear.us.kg
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  network: ws
-  tls: true
-  ws-opts:
-    path: /free/103.101.153.32:443
-    headers:
-      Host: nuclear.us.kg
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-2
-- type: vless
-  server: 104.18.12.229
-  port: 8443
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-  udp: true
-  network: ws
-  tls: true
-  servername: ydyg0908.mynameiszt.eu.org
-  client-fingerprint: random
-  ws-opts:
-    headers:
-      Host: ydyg0908.mynameiszt.eu.org
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-3
-- type: vless
-  server: 104.16.58.88
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  udp: true
-  network: ws
-  tls: true
-  servername: cfnode-11ivy8.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: cfnode-11ivy8.pages.dev
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-4
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-  udp: true
-  network: ws
-  tls: true
-  servername: tn1r.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: tn1r.eu.cc
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-5
-- type: vless
-  server: 104.17.148.111
-  port: 443
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: vpn-1fj.pages.dev
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-6
 - type: trojan
-  server: 66.163.114.114
+  server: 167.88.61.175
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
-  sni: learn.findconnectwithemployersandbuildprofessionalnetwork.com
-  name: 公益·EPODONIOS-4
+  sni: blog.browseseniorrolesandenhanceyourcareertoday.com
+  name: 公益·瑞典+V2CROSS.COM
 - type: trojan
   server: 66.163.114.126
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
   sni: resources.findconnectwithemployersandbuildprofessionalnetwork.com
+  name: 公益·EPODONIOS-4
+- type: trojan
+  server: 66.163.114.114
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  sni: learn.findconnectwithemployersandbuildprofessionalnetwork.com
   name: 公益·EPODONIOS-5
 - type: trojan
   server: 66.163.114.245
@@ -171,46 +53,33 @@ proxies:
   udp: true
   sni: findconnectwithemployersandbuildprofessionalnetwork.com
   name: 公益·EPODONIOS-6
-- type: vless
-  server: spacex.com
-  port: 443
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  udp: true
-  network: ws
-  tls: true
-  servername: wallweb6.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb6.pages.dev
-  name: 公益·🇨🇦 Canada, Toronto-2
-- type: trojan
-  server: 216.152.155.176
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: blog.nextjobopportunityandclaimyouridealrole.com
-  name: 公益·EPODONIOS-7
 - type: trojan
   server: 216.152.155.158
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
   sni: resources.nextjobopportunityandclaimyouridealrole.com
-  name: 公益·EPODONIOS-8
-- type: trojan
-  server: 216.152.155.23
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: courses.nextjobopportunityandclaimyouridealrole.com
-  name: 公益·EPODONIOS-9
+  name: 公益·EPODONIOS-7
 - type: trojan
   server: 216.152.155.59
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
   sni: api.nextjobopportunityandclaimyouridealrole.com
+  name: 公益·EPODONIOS-8
+- type: trojan
+  server: 216.152.155.176
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  sni: blog.nextjobopportunityandclaimyouridealrole.com
+  name: 公益·EPODONIOS-9
+- type: trojan
+  server: 216.152.155.23
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  sni: courses.nextjobopportunityandclaimyouridealrole.com
   name: 公益·EPODONIOS-10
 - type: trojan
   server: 216.152.156.212
@@ -237,33 +106,26 @@ proxies:
     path: /usserver
   name: 公益·4Jadi-d4ddae772f
 - type: trojan
-  server: 66.163.122.7
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  udp: true
-  sni: www.searchnationwidecareerchangehelperandguidancetoday.com
-  name: 公益·EPODONIOS-13
-- type: trojan
   server: 66.163.122.113
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
   sni: api.searchnationwidecareerchangehelperandguidancetoday.com
+  name: 公益·EPODONIOS-13
+- type: trojan
+  server: 66.163.122.7
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+  sni: www.searchnationwidecareerchangehelperandguidancetoday.com
   name: 公益·EPODONIOS-14
 - type: ss
-  server: 202.50.253.63
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 公益·IT22
-- type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 公益·IT23
+  name: 公益·IT25
 - type: ss
   server: 202.50.253.54
   port: 19999
@@ -272,6 +134,20 @@ proxies:
   udp: true
   name: 公益·IT33
 - type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 公益·IT35
+- type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 公益·IT23
+- type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
@@ -279,26 +155,12 @@ proxies:
   udp: true
   name: 公益·IT34
 - type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: 公益·新西兰+V2CROSS.COM
-- type: vless
-  server: wangcai.cf.877774.xyz
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  network: ws
-  tls: true
-  servername: ex3r.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-  name: 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-7
+  name: 公益·🇯🇵@vpn_ioss ♻️ سرورهای بیشتر ع
 - type: trojan
   server: 66.163.118.244
   port: 443
@@ -313,57 +175,26 @@ proxies:
   udp: true
   sni: courses.discovergreatjobsandadvanceyourcareer.com
   name: 公益·EPODONIOS-16
-- type: vless
-  server: 178.105.133.160
-  port: 4443
-  uuid: fb0818b3-4031-4843-b5f7-1d75177a1758
+- type: ss
+  server: 82.38.31.208
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  network: ws
-  tls: true
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  name: 公益·日期：11-08
-- type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: 17701bb3-3edc-4087-8b2f-c7b2066a4318
-  udp: true
-  network: ws
-  tls: true
-  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-  name: 公益·4Kian-616c5f8e4b
+  name: 公益·SS 82.38.31.208
 proxy-groups:
 - name: 公益节点
   type: select
   proxies:
   - 自动选择
   - 故障转移
-  - 公益·瑞典+V2CROSS.COM
   - 公益·EPODONIOS
   - 公益·EPODONIOS-2
   - 公益·EPODONIOS-3
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮-2
-  - 公益·🇨🇦 Canada, Toronto
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-2
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-3
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-4
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-5
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-6
+  - 公益·瑞典+V2CROSS.COM
   - 公益·EPODONIOS-4
   - 公益·EPODONIOS-5
   - 公益·EPODONIOS-6
-  - 公益·🇨🇦 Canada, Toronto-2
   - 公益·EPODONIOS-7
   - 公益·EPODONIOS-8
   - 公益·EPODONIOS-9
@@ -373,36 +204,25 @@ proxy-groups:
   - 公益·4Jadi-d4ddae772f
   - 公益·EPODONIOS-13
   - 公益·EPODONIOS-14
-  - 公益·IT22
-  - 公益·IT23
+  - 公益·IT25
   - 公益·IT33
+  - 公益·IT35
+  - 公益·IT23
   - 公益·IT34
-  - 公益·新西兰+V2CROSS.COM
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-7
+  - 公益·🇯🇵@vpn_ioss ♻️ سرورهای بیشتر ع
   - 公益·EPODONIOS-15
   - 公益·EPODONIOS-16
-  - 公益·日期：11-08
-  - 公益·4Kian-616c5f8e4b
+  - 公益·SS 82.38.31.208
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 公益·瑞典+V2CROSS.COM
   - 公益·EPODONIOS
   - 公益·EPODONIOS-2
   - 公益·EPODONIOS-3
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮-2
-  - 公益·🇨🇦 Canada, Toronto
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-2
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-3
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-4
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-5
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-6
+  - 公益·瑞典+V2CROSS.COM
   - 公益·EPODONIOS-4
   - 公益·EPODONIOS-5
   - 公益·EPODONIOS-6
-  - 公益·🇨🇦 Canada, Toronto-2
   - 公益·EPODONIOS-7
   - 公益·EPODONIOS-8
   - 公益·EPODONIOS-9
@@ -412,16 +232,15 @@ proxy-groups:
   - 公益·4Jadi-d4ddae772f
   - 公益·EPODONIOS-13
   - 公益·EPODONIOS-14
-  - 公益·IT22
-  - 公益·IT23
+  - 公益·IT25
   - 公益·IT33
+  - 公益·IT35
+  - 公益·IT23
   - 公益·IT34
-  - 公益·新西兰+V2CROSS.COM
-  - 公益·🌐 Anycast-IP | 🇨🇦 🇫🇮-7
+  - 公益·🇯🇵@vpn_ioss ♻️ سرورهای بیشتر ع
   - 公益·EPODONIOS-15
   - 公益·EPODONIOS-16
-  - 公益·日期：11-08
-  - 公益·4Kian-616c5f8e4b
+  - 公益·SS 82.38.31.208
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
